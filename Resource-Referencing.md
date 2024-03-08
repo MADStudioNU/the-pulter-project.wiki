@@ -9,7 +9,7 @@ Reference Object | Example
 Another TPP poem | `<ref type="pp-poem-ref" corresp="6">Universal Dissolution</ref>`
 _Curation_ (in the same poem) | `<ref type="pp-curations-ref" target="#ctxs">Seventeenth-Century English Views of Russians</ref>`
 _Curation_ (in a different poem) | `<ref type="pp-curation-ref" target="/poems/ae/upon-the-death-of-my-dear-and-lovely-daughter/#the-hunted-deer">The Hunted Deer</ref>`
-_Exploration_ | 
+_Exploration_ | `<ref target="//pulterproject.northwestern.edu/#hester-pulter-and-english-blazon" type="pp-exploration-ref">Hester Pulter and the Blazon in Early Modern England</ref>`
 TPP Site Page | 
 _Sounding_ | _TBA_
 
