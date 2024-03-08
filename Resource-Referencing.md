@@ -6,15 +6,26 @@ Below are the conventions used for linking to TPP resources (poems, <em>Curation
 Poems are encoded as XML documents with TEI schema. Generally, a link would be represented with a `tei:ref` tag.
 Reference Object | Example
 -- | --
-Another TPP poem |  `<ref type="pp-poem-ref" corresp="6">Universal Dissolution</ref>`
-_Curation_ (in the same poem) |  
+Another TPP poem | `<ref type="pp-poem-ref" corresp="6">Universal Dissolution</ref>`
+_Curation_ (in the same poem) | `<ref type="pp-curations-ref" target="#ctxs">Seventeenth-Century English Views of Russians</ref>`
 _Curation_ (in a different poem) |  
 _Exploration_ |  
 TPP Site Page |  
 _Sounding_ |  _TBA_
 
-### Important notes
-* Do not include * the poem number or say "(Poem X) in the text
+### Important Notes
+1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
+2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
+3. **Do not** include any quotation marks around the poem or connection title.
+
+**⛔ Incorrect**
+* ⛔ `<ref type="pp-poem-ref" corresp="44">A Solitary Discourse (Poem 44)</ref>`
+* ⛔ `<ref type="pp-poem-ref" corresp="44">“A Solitary Discourse”</ref>`
+* ⛔ `<ref type="pp-curations-ref" target="#ctxs">"Phalaris and Perillus in Early Modern Print"</ref>`
+
+**👌🏻 Correct**
+* 👌🏻 `<ref type="pp-poem-ref" corresp="79">The Porcupine (Emblem 13)</ref>`
+* 👌🏻 `<ref type="pp-curations-ref" target="#ctxs">Attitudes to Essex</ref>`
 
 ***
 
@@ -28,3 +39,6 @@ _Curation_ (any) |  
 _Exploration_ |  
 TPP Site Page |  
 _Sounding_ |  _TBA_
+
+### Important notes
+* Do not
