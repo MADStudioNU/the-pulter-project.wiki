@@ -8,12 +8,12 @@ Reference Object | Example
 -- | --
 Another TPP poem | `<ref type="pp-poem-ref" corresp="6">Universal Dissolution</ref>`
 _Curation_ (in the same poem) | `<ref type="pp-curations-ref" target="#ctxs">Seventeenth-Century English Views of Russians</ref>`
-_Curation_ (in a different poem) |  
-_Exploration_ |  
-TPP Site Page |  
-_Sounding_ |  _TBA_
+_Curation_ (in a different poem) | `<ref type="pp-curation-ref" target="/poems/ae/upon-the-death-of-my-dear-and-lovely-daughter/#the-hunted-deer">The Hunted Deer</ref>`
+_Exploration_ | 
+TPP Site Page | 
+_Sounding_ | _TBA_
 
-### Important Notes
+**⚠️ Important Notes**
 1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
 2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
 3. **Do not** include any quotation marks around the poem or connection title.
@@ -40,5 +40,5 @@ _Exploration_ |  
 TPP Site Page |  
 _Sounding_ |  _TBA_
 
-### Important notes
+**⚠️Important notes**
 * Do not
