@@ -1,1 +1,30 @@
 Below is a list of things to pay a little extra attention to before publishing a Poem/Curation/Exploration. These are the most frequent formatting issues that sneak into the published stuff. This is meant to be added to the main “Style Guide” that the encoders consult when working on new content.
+
+***
+
+## General Formatting
+### Hyperlinks
+Do not include the protocol (`http:` or `https:`) in `src` attribute of an external link.
+
+For the internal links, use relative URLs, for example `<a class="pp-curation-ref" href="/poems/ee/two-mountebanks-emblem-6/#what-is-a-mountebank" target="_blank">What Is a Mountebank?</a>`.
+
+### Apostrophes
+Apostrophes must be represented with `’` and not with `'`.
+
+### Ellipses
+Ellipses must be represented with `…` and not with three consecutive dot characters `...`.
+
+### Em Dashes
+Em dashes must be encoded with the em dash character `—`. Often, collaborators would use a pair of hyphens `--` or a single hyphen `-`.
+
+### En dashes
+Numerical ranges (pages, years, etc.) must have an en dash `–` as a separator. En dash is shorter than the em dash but longer than the hyphen.
+
+**⚠️ Compare these**: -, –, — (hyphen, en dash, em dash).
+
+***
+
+## TPP Specific Conventions
+### Inter poem links
+
+### Connection (Curations/Explorations) references
