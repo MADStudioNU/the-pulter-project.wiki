@@ -1,1 +1,1 @@
-TBA
+This step-by-step account of encoding a poem allows people without much TEI knowledge to encode texts.
