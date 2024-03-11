@@ -11,7 +11,7 @@ _Curation_ (in the same poem) | `<ref type="pp-curations-ref" target="#ctxs">Sev
 _Curation_ (in a different poem) | `<ref type="pp-curation-ref" target="/poems/ae/upon-the-death-of-my-dear-and-lovely-daughter/#the-hunted-deer">The Hunted Deer</ref>`
 _Exploration_ | `<ref target="//pulterproject.northwestern.edu/#hester-pulter-and-english-blazon" type="pp-exploration-ref">Hester Pulter and the Blazon in Early Modern England</ref>`
 TPP Site Page | 
-_Sounding_ | _TBA_
+_Sounding_ | —
 
 **⚠️ Important Notes**
 1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
@@ -34,11 +34,11 @@ Connections are encoded as HTML pages. Links are marked up with the `<a></a>` ta
 
 Reference Object | Example
 -- | --
-Poem |  
-_Curation_ (any) |  
-_Exploration_ |  
-TPP Site Page |  
-_Sounding_ |  _TBA_
+Poem | 
+_Curation_ (any) | 
+_Exploration_ | 
+TPP Site Page | 
+_Sounding_ | —
 
 **⚠️Important notes**
 * Do not
