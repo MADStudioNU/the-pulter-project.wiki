@@ -31,8 +31,8 @@ Em dash | — | ...
 ***
 
 ## TPP Specific Conventions
-### Inter poem links
-Please see ...
+### References within Poems
+https://github.com/MADStudioNU/the-pulter-project/wiki/Linking-to-TPP-Resources#from-a-poem
 
-### Connection (Curations/Explorations) references
+### References within Connections
 Please see ...
