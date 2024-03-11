@@ -10,22 +10,8 @@ Another TPP poem | `<ref type="pp-poem-ref" corresp="6">Universal Dissolution</r
 _Curation_ (in the same poem) | `<ref type="pp-curations-ref" target="#ctxs">Seventeenth-Century English Views of Russians</ref>`
 _Curation_ (in a different poem) | `<ref type="pp-curation-ref" target="/poems/ae/upon-the-death-of-my-dear-and-lovely-daughter/#the-hunted-deer">The Hunted Deer</ref>`
 _Exploration_ | `<ref target="//pulterproject.northwestern.edu/#hester-pulter-and-english-blazon" type="pp-exploration-ref">Hester Pulter and the Blazon in Early Modern England</ref>`
-TPP Site Page | 
+TPP Site Page | `<ref target="/about-project-conventions.html#top" type="new-window-url">See full conventions for the transcriptions here.</ref>`
 _Sounding_ | —
-
-**⚠️ Important Notes**
-1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
-2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
-3. **Do not** include any quotation marks around the poem or connection title.
-
-**⛔ Incorrect**
-* ⛔ `<ref type="pp-poem-ref" corresp="44">A Solitary Discourse (Poem 44)</ref>`
-* ⛔ `<ref type="pp-poem-ref" corresp="44">“A Solitary Discourse”</ref>`
-* ⛔ `<ref type="pp-curations-ref" target="#ctxs">"Phalaris and Perillus in Early Modern Print"</ref>`
-
-**👌🏻 Correct**
-* 👌🏻 `<ref type="pp-poem-ref" corresp="79">The Porcupine (Emblem 13)</ref>`
-* 👌🏻 `<ref type="pp-curations-ref" target="#ctxs">Attitudes to Essex</ref>`
 
 ***
 
@@ -40,5 +26,18 @@ _Exploration_ | `<a class="pp-exploration-ref" href="/#hester-pulter-and-english
 TPP Site Page | `<a href="/about-the-project.html" target="_blank">What is The Pulter Project?</a>`
 _Sounding_ | —
 
-**⚠️Important notes**
-* Do not
+***
+
+### ⚠️ Important Notes
+1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
+2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
+3. **Do not** include any quotation marks around the poem or connection title.
+
+**⛔ Incorrect**
+* ⛔ `<ref type="pp-poem-ref" corresp="44">A Solitary Discourse (Poem 44)</ref>`
+* ⛔ `<ref type="pp-poem-ref" corresp="44">“A Solitary Discourse”</ref>`
+* ⛔ `<ref type="pp-curations-ref" target="#ctxs">"Phalaris and Perillus in Early Modern Print"</ref>`
+
+**👌🏻 Correct**
+* 👌🏻 `<ref type="pp-poem-ref" corresp="79">The Porcupine (Emblem 13)</ref>`
+* 👌🏻 `<ref type="pp-curations-ref" target="#ctxs">Attitudes to Essex</ref>`
