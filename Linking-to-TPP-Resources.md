@@ -34,13 +34,13 @@ _Sounding_ | —
 3. **Do not** include any quotation marks around the poem or connection title;
 4. For external links, omit the protocol (`http:` or `https;`).
 
-**⛔ Incorrect**
+**Incorrect**
 * ⛔ `<ref type="pp-poem-ref" corresp="44">A Solitary Discourse (Poem 44)</ref>`
 * ⛔ `<ref type="pp-poem-ref" corresp="44">“A Solitary Discourse”</ref>`
 * ⛔ `<ref type="pp-curations-ref" target="#ctxs">"Phalaris and Perillus in Early Modern Print"</ref>`
 * ⛔ `<ref target="http://www.westminster-abbey.org/abbey-commemorations/commemorations/robert-devereux-3rd-earl-of-essex" type="new-window-url">St John the Baptist’s chapel</ref>`
 
-**👌🏻 Correct**
+**Correct**
 * 👌🏻 `<ref type="pp-poem-ref" corresp="79">The Porcupine (Emblem 13)</ref>`
 * 👌🏻 `<ref type="pp-curations-ref" target="#ctxs">Attitudes to Essex</ref>`
 * 👌🏻 `<ref target="//www.westminster-abbey.org/abbey-commemorations/commemorations/robert-devereux-3rd-earl-of-essex" type="new-window-url">St John the Baptist’s chapel</ref>`
