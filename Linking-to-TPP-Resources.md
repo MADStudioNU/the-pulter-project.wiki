@@ -28,7 +28,7 @@ _Sounding_ | —
 
 ***
 
-### ⚠️ Important Notes
+## ⚠️ Important Notes
 1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
 2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
 3. **Do not** include any quotation marks around the poem or connection title.
