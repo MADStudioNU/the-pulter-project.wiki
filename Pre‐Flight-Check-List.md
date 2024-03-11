@@ -35,4 +35,4 @@ Em dash | — | ...
 See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Linking-to-TPP-Resources#from-a-poem).
 
 ### References within Connections
-See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Pre%E2%80%90Flight-Check-List#references-within-connections).
+See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Linking-to-TPP-Resources#from-a-connection).
