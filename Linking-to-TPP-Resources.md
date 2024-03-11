@@ -34,7 +34,7 @@ Connections are encoded as HTML pages. Links are marked up with the `<a></a>` ta
 
 Reference Object | Example
 -- | --
-Poem | 
+Poem | `<a class="pp-poem-ref" href="/poems/65" title="Read “The Hope” (Poem 65)" target="_blank"><span class="t">The Hope</span><span class="idx">65</span></a>`
 _Curation_ (any) | `<a class="pp-curation-ref" href="/poems/ae/the-circle-1/#sighs-and-tears" target="_blank">Sighs and Tears</a>`
 _Exploration_ | 
 TPP Site Page | 
