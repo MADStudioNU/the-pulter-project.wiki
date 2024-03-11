@@ -4,7 +4,7 @@ Below is a list of things to pay a little extra attention to before publishing a
 
 ## General Formatting
 ### Hyperlinks
-Do not include the protocol (`http:` or `https:`) in `src` attribute of an external link.
+Do not include the protocol (`http:` or `https:`) in `src` attribute of an external link. Start with the double forward slash: `target="//pulterproject.northwestern.edu/about-project-conventions.html"`
 
 For the internal links, use relative URLs, for example `<a class="pp-curation-ref" href="/poems/ee/two-mountebanks-emblem-6/#what-is-a-mountebank" target="_blank">What Is a Mountebank?</a>`.
 
