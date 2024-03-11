@@ -36,8 +36,8 @@ Reference Object | Example
 -- | --
 Poem | `<a class="pp-poem-ref" href="/poems/65" title="Read “The Hope” (Poem 65)" target="_blank"><span class="t">The Hope</span><span class="idx">65</span></a>`
 _Curation_ (any) | `<a class="pp-curation-ref" href="/poems/ae/the-circle-1/#sighs-and-tears" target="_blank">Sighs and Tears</a>`
-_Exploration_ | 
-TPP Site Page | 
+_Exploration_ | `<a class="pp-exploration-ref" href="/#hester-pulter-and-english-blazon" target="_blank">Hester Pulter and the Blazon in Early Modern England</a>`
+TPP Site Page | `<a href="/about-the-project.html" target="_blank">What is The Pulter Project?</a>`
 _Sounding_ | —
 
 **⚠️Important notes**
