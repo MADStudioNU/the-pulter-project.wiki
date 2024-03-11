@@ -1,1 +1,1 @@
-Welcome to the the-pulter-project wiki!
+Welcome to The Pulter Project wiki!
