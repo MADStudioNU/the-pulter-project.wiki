@@ -1,5 +1,9 @@
 Below are the conventions used for linking to TPP resources (poems, <em>Curations</em>, <em>Explorations</em>) within the site.
 
+<img width="259" alt="Screenshot 2024-03-11 at 2 58 13 PM" src="https://github.com/MADStudioNU/the-pulter-project/assets/2558705/b04ace6d-8448-4510-9f07-eb4dfc94638a">
+
+<img width="233" alt="Screenshot 2024-03-11 at 2 59 19 PM" src="https://github.com/MADStudioNU/the-pulter-project/assets/2558705/8d57813c-a1b7-458c-8525-cadb8d8fea4b">
+
 ***
 
 ## From a Poem
