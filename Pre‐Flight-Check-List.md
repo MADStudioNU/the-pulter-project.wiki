@@ -1,1 +1,1 @@
-.
+Below is a list of things to pay a little extra attention to before publishing a Poem/Curation/Exploration. These are the most frequent formatting issues that sneak into the published stuff. This is meant to be added to the main “Style Guide” that the encoders consult when working on new content.
