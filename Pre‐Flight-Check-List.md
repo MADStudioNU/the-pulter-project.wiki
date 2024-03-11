@@ -20,7 +20,13 @@ Em dashes must be encoded with the em dash character `—`. Often, collaborators
 ### En dashes
 Numerical ranges (pages, years, etc.) must have an en dash `–` as a separator. En dash is shorter than the em dash but longer than the hyphen.
 
-**⚠️ Compare these**: -, –, — (hyphen, en dash, em dash).
+### ⚠️ Hyphen/En Dash/Em Dash Comparison
+
+Character Name | Character | Example
+-- | -- | --
+Hyphen | - | ...
+En dash | - | ...
+Em dash | - | ...
 
 ***
 
