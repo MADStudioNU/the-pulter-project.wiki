@@ -37,7 +37,11 @@ Lines roughly around the 150 mark contain the different titles for each edition 
 
 ### F. Editorial Notes
 
-Editorial notes begin around 160, and describe how a particular editor or group of editors decided to edit their poems. The notes for transcriptions and EEs are included in the template, and notes for the AEs are at the top of each poem’s Google Doc. Simply copy and paste these into the `<note>` tag for the AE (line 176). 
+Editorial notes begin around 160, and describe how a particular editor or group of editors decided to edit their poems. The notes for transcriptions and EEs are included in the template, and notes for the AEs are at the top of each poem’s Google Doc. Simply copy and paste these into the `<note>` tag for the AE (line 176).
+
+## Headnotes
+
+Headnotes are (theoretically) brief introductions to or explanations of a poem, and thus are only present in the EE and AE. These notes begin around line 170. Again, copy these from their respective Docs into the `<note>` tag. For multi-paragraph notes, put each paragraph in a `<p>` tag. Headnotes frequently have references to other poems or bibliographic data; most of the code needed for this can be found in section IV (Any quotation can use the code found in IV.E). All code particular to headnotes can be found below.
 
 
 
