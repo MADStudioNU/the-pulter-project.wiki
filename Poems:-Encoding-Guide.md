@@ -111,5 +111,11 @@ Some poems have more than one AE. In that case, copy and paste a new line of cod
 
 Make sure to do the same thing not only with `<l>` segments (lines of poetry) but also for authors, facsimile, headnotes, and editorial notes. Check out a good example of a poem with multiple AEs: [Poem 65](https://github.com/MADStudioNU/the-pulter-project/blob/develop/pulter-poems/pulter_065.xml).
 
+## C. Emblem Sequence Number
+Every emblem has an emblem number or sequence number on the left margin of the first line. Make sure you encode this number in the transcription by inserting the code `<fw type="seqNum" place="inline">##</fw>` before the first word of the first. For example, the first line of Poem 93 (Emblem 28) looks like: `<rdg wit="#ft"><fw type="seqNum" place="inline">28</fw>Vain Erostratus was Soe fond of &ff;ame</rdg>`.
 
+## D. Special Characters
 
+Occasionally, you will come across two scribal quirks that we have decided to specially encode: “ff” and barred letters. The double f is used in place of a capital letter f. In order to display this properly, change all instances of “ff” at the beginning of a word to `&ff;`.
+
+Ampersands should be encoded as `&amp;` and em-dashes as `&mdash;` (not double en-dashes). Em-dashes can also be used without encoding, just make sure the character is not an en-dash or hyphen—em-dashes are always longer. An alternate way of encoding the correct em-dash character in Oxygen is by searching for either “Em dash” or the decimal number “8212” in the character map (Edit>Insert Character from Map), selecting the right character, and clicking “Insert.” See more on this topic [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Pre%E2%80%90Flight-Check-List#hyphenen-dashem-dash-comparison).
