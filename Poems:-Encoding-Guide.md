@@ -78,7 +78,7 @@ The important thing to note for headnotes is that the Versioning Machine version
 
 # III. Body of the Poem
 
-## A. Encoding the Texts
+## A. General Principles
 It’s easier and more practical to line-by-line across all editions. First, open the documents for all three editions of your chosen poem. Then locate the start of the poem’s body code (line 192.) Each `<l>` segment represents a single line of poetry across all editions, with the attribute `n=""` indicating the line number of the poem. Copy the first line of the transcription into the tag for poem line 1, which looks like `<rdg wit="#ft">`. Do the same for the first line of the EE and AE, which go under `<rdg wit="#ee">` and `<rdg wit="#ae"`>, respectively. You should end up with three lines of code that look like this (an excerpt from “The Circle [1]”, Poem 17):
 
 ```
@@ -92,4 +92,24 @@ It’s easier and more practical to line-by-line across all editions. First, ope
 ```
 
 Repeat this process for each line of poetry, then delete any unneeded code at the end. On the off chance that you encode a poem longer than 200 lines, you can always add more, but don’t forget to include the correct line numbers.
+
+## B. Multiple AEs
+
+Some poems have more than one AE. In that case, copy and paste a new line of code for each new AE and label them “a2,” “a3,” etc. For example, the set of codes above would be:
+
+```
+<l n="1">
+  <app>
+    <rdg wit="#ft">In Sighs and tears there is noe end</rdg>
+    <rdg wit="#ee">In sighs and tears there is no end;</rdg>
+    <rdg wit="#ae">In sighs and tears there is no end;</rdg>
+    <rdg wit="#a2">[CONTENT]</rdg>
+    <rdg wit="#a3">[CONTENT]</rdg>
+  </app>
+</l>
+```
+
+Make sure to do the same thing not only with `<l>` segments (lines of poetry) but also for authors, facsimile, headnotes, and editorial notes. Check out a good example of a poem with multiple AEs: [Poem 65](https://github.com/MADStudioNU/the-pulter-project/blob/develop/pulter-poems/pulter_065.xml).
+
+
 
