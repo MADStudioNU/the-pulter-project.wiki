@@ -1,13 +1,11 @@
-# Poem Encoding
-
 This step-by-step account of encoding a poem allows people without much TEI knowledge to encode texts.
 
 To start, download [the encoding template](https://github.com/MADStudioNU/the-pulter-project/blob/develop/pulter-poems/_pulter_000.xml) from TPP’s GitHub repository. This file is the starting point for all of the encoded poems. It contains the relevant metadata fields in addition to space for 200 lines of poetry.
 
 To help encode the project’s poems, request access to [this with metadata sheet hosted on Google Spreadsheets](https://docs.google.com/spreadsheets/d/1zv-dZ8TMdGD13u66NhCAqDNIvcUKtS8XfPKfbE4Ulvw/edit#gid=1863055128).
 
-## Metadata
-### A. Title and Number
+# I. Metadata
+## A. Title and Number
 
 The first task is to fill in basic poem number and title metadata, in three places. Line 11 contains the tag `<TEI>` with the attribute and `xml:id`, which gives us the name of the document. All encoded Pulter poems use the following name: `mads.pp.00`. Just replace the 00 of `mads.pp.0` with the number of whichever poem you’re working on, and you’re good to go! For example, the ID for poem 7 would look like the following: xml:id=`mads.pp.7`.
 
@@ -17,31 +15,57 @@ Line 16 has the sub-title, which in this case is the poem number. Put the poem n
 
 [to add: add poem metadata to the manifest]
 
-### B. Tags and Keywords
+## B. Tags and Keywords
 
 [to add: add poem tags and keywords to the manifest]
 
-### C. Facsimile Images
+## C. Facsimile Images
 
 Next are the facsimile pages, which begin in line 118. For this you’ll need both the page numbers for each poem (column E) and the [“Index of Pulter Images” spreadsheet](https://docs.google.com/spreadsheets/d/1-m4DOgpAi2iSmTkx1R5hHFfIuTvm6bE9hSzqm9786CQ/edit#gid=0)[https://docs.google.com/spreadsheets/d/1-m4DOgpAi2iSmTkx1R5hHFfIuTvm6bE9hSzqm9786CQ/edit#gid=0](https://docs.google.com/spreadsheets/d/1-m4DOgpAi2iSmTkx1R5hHFfIuTvm6bE9hSzqm9786CQ/edit%23gid=0). Look up the page number for a poem page on the index, then copy the number in the “Leeds Photo ID” column next to it. This is the number used to identify the page in the `<facsimile>` section. Starting at line 139, there are a number of `<graphic>` tags, each corresponding to a single page. Within the tag are two attributes: “url” and “xml:id”. The former contains the link to the page image, which, in the template, is always `./document_images/7610_024.jpg`; the latter is the unique ID for that page, which reads `f7610_000`.
 
 In both cases, replace the string of numbers with the text that you copied earlier. For example, the poem “Like Lily Leaves” is on page 16r. On the index spreadsheet that corresponds to the image ID 7610_035. If we replace the number strings in the template with this one, we end up with `url="./document_images/7610_035.jpg"` and `xml:id="f7610_035"`. Don’t forget to leave the “.jpg” part of the URL and the “f” in `xml:id`, otherwise the images won’t display correctly. Repeat this process once for each page in the poem.
 
-### D. Editors
+## D. Editors
 
 The `<witness>` tags from lines 127-129 contain information about the editors of each edition, as well as the last time they were updated. Leah Knight and Wendy Wall will always be listed as the editors of the transcription and Elemental Edition, but the Amplified Edition editor(s) vary. The editor’s name is usually found on the AE Google Doc of the poem or in [the main metadata Google spreadsheet](https://docs.google.com/spreadsheets/d/1zv-dZ8TMdGD13u66NhCAqDNIvcUKtS8XfPKfbE4Ulvw/edit#gid=1054832513); copy it into the `<persName>` tag for the AE edition (line 129.) In the case of multiple editors, add another `<persName>` tag for the second editor.
 
-### E. Edition Titles
+## E. Edition Titles
 
 Lines roughly around the 150 mark contain the different titles for each edition within the `<rdg>` tag. The title for a poem edition can be found on its Google Doc, generally bolded at the top. However, a number of transcriptions lack a title, in which case, put “[Untitled]” in the field instead, **or** “[Emblem #]” in the case of an emblem poem.
 
-### F. Editorial Notes
+## F. Editorial Notes
 
 Editorial notes begin around 160, and describe how a particular editor or group of editors decided to edit their poems. The notes for transcriptions and EEs are included in the template, and notes for the AEs are at the top of each poem’s Google Doc. Simply copy and paste these into the `<note>` tag for the AE (line 176).
 
-## Headnotes
+# II. Headnotes
 
 Headnotes are (theoretically) brief introductions to or explanations of a poem, and thus are only present in the EE and AE. These notes begin around line 170. Again, copy these from their respective Docs into the `<note>` tag. For multi-paragraph notes, put each paragraph in a `<p>` tag. Headnotes frequently have references to other poems or bibliographic data; most of the code needed for this can be found in section IV (Any quotation can use the code found in IV.E). All code particular to headnotes can be found below.
 
+## A. Footnotes
+Sometimes, editors append footnotes to their headnotes, which will be encoded as footnotes instead of pop-up notes attached to certain words. In these cases, we use the standard method for encoding notes but attach the note to a footnote numeral. For example, the first footnote would be encoded like this:
 
+```
+<seg>1<note type="gloss">[ CONTENT OF NOTE ]</note></seg>
+```
 
+For this to appear properly on the website, the note type must be “gloss”. If there are multiple footnotes to a headnote, use different numbers for each.
+
+## B. Images
+
+Some editors will choose to add images to their headnotes. To encode this, simply add in this code wherever the image is included in the document.
+
+```
+<figure>
+  <graphic url="/images/poems/p[ POEM NUMBER ]-1.jpg"/>
+    <head>[ TITLE OF IMAGE ]</head>
+    <figDesc>[ DESCRIPTION AND/OR CITATION OF IMAGE ]</figDesc>
+</figure>
+```
+
+If there are multiple images, change the `p[ POEM NUMBER ]-1` to `-2`, `-3`, and so on. Images will frequently not have titles and the entire `<head>[ TITLE OF IMAGE ]</head>` portion can be cut out if so.
+
+To insert the actual image, save it as a .jpg file with quality above .7 and resize the width to 800px (just like a Curation image). Then upload this to [this folder](https://github.com/MADStudioNU/the-pulter-project/tree/develop/pulter-site/images/poems).
+
+## C. Block Quotations and/or Epigraphs
+
+Most of the instructions for encoding this can be found in sections IV.E. To restate it for clarity, “wrap the tag `<cit>` and `<quote>` around the whole quoted portion (`<quote>` must be contained by `<cit>`). If the quoted content is poetry, make sure to also wrap the `<lg>` tag around the stanzas and `<l>` around each line. If there is a source statement, wrap the tag `<bibl>` around the source statement. If the source statement is a reference to another TPP page, use the standard hyperlink tag `<ref>`. Note that `<bibl>` and `<ref>` must also be contained within `<cit>`.”
