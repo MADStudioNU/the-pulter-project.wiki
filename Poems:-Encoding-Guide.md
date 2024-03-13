@@ -30,3 +30,14 @@ In both cases, replace the string of numbers with the text that you copied earli
 ### D. Editors
 
 The `<witness>` tags from lines 127-129 contain information about the editors of each edition, as well as the last time they were updated. Leah Knight and Wendy Wall will always be listed as the editors of the transcription and Elemental Edition, but the Amplified Edition editor(s) vary. The editor’s name is usually found on the AE Google Doc of the poem or in [the main metadata Google spreadsheet](https://docs.google.com/spreadsheets/d/1zv-dZ8TMdGD13u66NhCAqDNIvcUKtS8XfPKfbE4Ulvw/edit#gid=1054832513); copy it into the `<persName>` tag for the AE edition (line 129.) In the case of multiple editors, add another `<persName>` tag for the second editor.
+
+### E. Edition Titles
+
+Lines roughly around the 150 mark contain the different titles for each edition within the `<rdg>` tag. The title for a poem edition can be found on its Google Doc, generally bolded at the top. However, a number of transcriptions lack a title, in which case, put “[Untitled]” in the field instead, **or** “[Emblem #]” in the case of an emblem poem.
+
+### F. Editorial Notes
+
+Editorial notes begin around 160, and describe how a particular editor or group of editors decided to edit their poems. The notes for transcriptions and EEs are included in the template, and notes for the AEs are at the top of each poem’s Google Doc. Simply copy and paste these into the `<note>` tag for the AE (line 176). 
+
+
+
