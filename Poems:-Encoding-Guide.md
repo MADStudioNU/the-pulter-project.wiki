@@ -69,3 +69,12 @@ To insert the actual image, save it as a .jpg file with quality above .7 and res
 ## C. Block Quotations and/or Epigraphs
 
 Most of the instructions for encoding this can be found in sections IV.E. To restate it for clarity, “wrap the tag `<cit>` and `<quote>` around the whole quoted portion (`<quote>` must be contained by `<cit>`). If the quoted content is poetry, make sure to also wrap the `<lg>` tag around the stanzas and `<l>` around each line. If there is a source statement, wrap the tag `<bibl>` around the source statement. If the source statement is a reference to another TPP page, use the standard hyperlink tag `<ref>`. Note that `<bibl>` and `<ref>` must also be contained within `<cit>`.”
+
+The important thing to note for headnotes is that the Versioning Machine version of a poem will collapse all formatting, both for the actual content of the quotes and its citation. To circumvent this, you need to do a few things:
+
+* surround the quote in curly quotation marks (but within the `<cit>` and `<quote>` tags);
+* for block quotations, surround the citation with parentheses (but within the `<bibl>` tag. If it’s another TPP page, wrap a `<bibl>` tag around the `<ref>` tag and place parentheses between the two tags);
+* for epigraphs, place an em-dash before the citation (but within the `<bibl>` tag. If it’s another TPP page, wrap a `<bibl>` tag around the `<ref>` tag and place parentheses between the two tags).
+
+# III. Body of the Poem
+
