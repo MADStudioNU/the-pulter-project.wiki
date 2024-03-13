@@ -140,4 +140,8 @@ In cases where the scribe has crossed out, erased, or otherwise tried to remove 
 
 ## G. Abbreviations
 
-Sometimes the scribe shortens common words and places part of them in superscript. This is a different case from where words are inserted in superscript, and is encoded very differently. First wrap the word with the tags <w> (word) and <abbr>, and add the element “lemma” to <w> stating what the full word is. If any part of the transcription is in superscript, mark it as <hi rend=“superscript”>. For example, if “with” is abbreviated to “w:th”, the end result would be <w lemma="with"><abbr>w:<hi rend="superscript">th</hi></abbr></w>.
+Sometimes the scribe shortens common words and places part of them in superscript. This is a different case from where words are inserted in superscript, and is encoded very differently. First wrap the word with the tags `<w>` (word) and `<abbr>`, and add the element “lemma” to `<w>` stating what the full word is. If any part of the transcription is in superscript, mark it as `<hi rend="superscript">`. For example, if “with” is abbreviated to “w:th”, the end result would be `<w lemma="with"><abbr>w:<hi rend="superscript">th</hi></abbr></w>`.
+
+## H. Stanzas
+
+Certain poems are divided into stanzas of three or more lines. To group them, put the `<lg>` tag around all of the lines in the stanza. You can also add the attributes `type="stanza"` (useful if there are other kinds of breaks in the poem) and `n=""` to denote the number of the stanza. Hence the tag for the first stanza of a poem would look like `<lg type="stanza" n="1">`.
