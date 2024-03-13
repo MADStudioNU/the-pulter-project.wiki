@@ -119,3 +119,25 @@ Every emblem has an emblem number or sequence number on the left margin of the f
 Occasionally, you will come across two scribal quirks that we have decided to specially encode: “ff” and barred letters. The double f is used in place of a capital letter f. In order to display this properly, change all instances of “ff” at the beginning of a word to `&ff;`.
 
 Ampersands should be encoded as `&amp;` and em-dashes as `&mdash;` (not double en-dashes). Em-dashes can also be used without encoding, just make sure the character is not an en-dash or hyphen—em-dashes are always longer. An alternate way of encoding the correct em-dash character in Oxygen is by searching for either “Em dash” or the decimal number “8212” in the character map (Edit>Insert Character from Map), selecting the right character, and clicking “Insert.” See more on this topic [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Pre%E2%80%90Flight-Check-List#hyphenen-dashem-dash-comparison).
+
+Bars over letters, which appear as “ā” in the transcription, are a contraction containing that particular letter followed by an “m” or “n” sound. These are encoded by wrapping the letter with `<hi rend="overline">`.
+
+Quotation marks (double `“ ”` and singular `‘’`) must be encoded as the correct characters, rather than the straight single or double characters (`' "`). The macOS keyboard shortcuts for curled apostrophes/single quotation marks are option + ] and option + shift ]; for curled double quotation marks the shortcuts are option + [ and option + shift + [. Ellipses also require the correct character (`…`).
+
+Multiple consecutive blank spaces whitespace characters are treated as one by default. In order to explicitly insert blank spaces, use this numeric entity reference `&#160;` for each blank space.
+
+## E. Sub- and Superscript
+
+The scribe frequently inserts letters or words into an already-composed passage, usually by putting a caret below the line and writing the text above it. In cases where sub- or superscript is clearly added, use the tag `<add place="">`, and put either “above” or “below” for super- or subscript, respectively. So, encoding a place where the scribe wrote a caret and inserted the word “breast” would look something like this (Poem 49, line 1):
+
+```
+… in my<add place="below">^</add><add place="above">Breast</add>?
+```
+
+## F. Strikethroughs and Erasures
+
+In cases where the scribe has crossed out, erased, or otherwise tried to remove text, use the tag `<del>`. Put the tag only around the individual words or letters that have been deleted—so if the scribe wrote “Ioyes” and then crossed out the “es”, it would look like `Ioy<del>es</del>`.
+
+## G. Abbreviations
+
+Sometimes the scribe shortens common words and places part of them in superscript. This is a different case from where words are inserted in superscript, and is encoded very differently. First wrap the word with the tags <w> (word) and <abbr>, and add the element “lemma” to <w> stating what the full word is. If any part of the transcription is in superscript, mark it as <hi rend=“superscript”>. For example, if “with” is abbreviated to “w:th”, the end result would be <w lemma="with"><abbr>w:<hi rend="superscript">th</hi></abbr></w>.
