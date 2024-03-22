@@ -1,1 +1,1 @@
-Welcome to The Pulter Project wiki. This collection of pages contains useful information for encoders.
+Welcome to The Pulter Project Wiki. This collection of pages contains useful information for those who encode poems editions and Connections.
