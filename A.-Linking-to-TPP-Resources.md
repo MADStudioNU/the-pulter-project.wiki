@@ -36,7 +36,7 @@ _Sounding_ | —
 1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
 2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
 3. **Do not** include any quotation marks around the poem or connection title;
-4. For external links, omit the protocol (`http:` or `https;`).
+4. For external links, omit the protocol (`http:` or `https:`).
 
 **Incorrect**
 * ⛔ `<ref type="pp-poem-ref" corresp="44">A Solitary Discourse (Poem 44)</ref>`
