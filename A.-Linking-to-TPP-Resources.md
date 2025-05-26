@@ -25,7 +25,7 @@ Connections are encoded as HTML pages. Links are marked up with the `<a></a>` ta
 Reference Object | Example
 -- | --
 Poem | `<a class="pp-poem-ref" href="/poems/78" title="Read “This Vast Leviathan” (Emblem 12)" target="_blank"><span class="t">This Vast Leviathan (Emblem 12)</span><span class="idx">78</span></a>`
-_Curation_ (any) | `<ref type="pp-curation-ref" target="/poems/ae/the-turtle-and-his-paramour-emblem-47/#approaches-to-early-modern-chastity">Approaches to Early Modern Chastity</ref>`
+_Curation_ (any) | `<a class="pp-curation-ref" href="/poems/ae/this-was-written-in-1648-when-i-lay-in-with-my-son-john/#lying-in" target="_blank">Lying-In</a>`
 _Exploration_ | `<a class="pp-exploration-ref" href="/#hester-pulter-and-english-blazon" target="_blank">Hester Pulter and the Blazon in Early Modern England</a>`
 TPP Site Page | `<a href="/about-the-project.html" target="_blank">What is The Pulter Project?</a>`
 _Sounding_ | —
@@ -33,8 +33,8 @@ _Sounding_ | —
 ***
 
 ## ⚠️ Important Notes
-1. **Do not** include the poem number or print “(Poem X)” in the body of a poem link;
-2. For the emblems, **do** include the emblem number in parenthesis (Emblem X);
+1. For non emblems, **do not** include the poem number or print “(Poem X)” in the body of a poem link;
+2. For the emblems (Poem 67 - 119), **do** include the emblem number in parenthesis (Emblem X);
 3. **Do not** include any quotation marks around the poem or connection title;
 4. For external links, omit the protocol (`http:` or `https:`).
 
