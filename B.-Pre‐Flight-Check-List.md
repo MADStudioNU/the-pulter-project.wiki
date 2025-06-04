@@ -13,16 +13,13 @@ Ampersand must be encoded as `&amp;`.
 
 ### Apostrophes and Quotation Marks
 Apostrophes must be represented with `’` and not with `'`. 
-
 Mac keyboard shortcut: `option + ]`.
 
 Quotation marks must be represented with `“ ”` and not with `" "`. 
-
 Mac keyboard shortcuts: `option + [` and `option + shift + [`.
 
 ### Ellipses
 Ellipses must be represented with `…` and not with three consecutive dot characters `...`.
-
 Mac keyboard shortcut: `option + ;`.
 
 ### Em Dashes
