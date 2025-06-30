@@ -48,7 +48,7 @@ There is a rather overwhelming load of information on the GitHub Wiki, so here a
 * Start with the guide for the type of content you need to encode, and do not worry about the other materials until you need to. For example, if you need to start working on a Curation, read the Connections: Encoding Guide page carefully. Leave the Poems: Encoding Guide for now, because it can get confusing trying to understand and remember two different markup languages at the same time.
 * We have prepared cheat sheets and checklists for ease of reference. They're labeled with letters (A, B, C) in the GitHub Wiki. Once you've had an overall sense of how to encode, take advantage of these cheat sheets.
 * There are a few sections that you can **skip or skim** when reading through the Encoding Guides when you first read through. Once you've felt more confident with encoding or if you're curious, I encourage you to go back and review these sections: 
-  * For Poems: Encoding Guide, skim: I.1.B-C (skip), II.C, III.C (skip), III.E-G, III.I-J (skip)
+  * For Poems: Encoding Guide, skim: II.C, III.E-G and skip: I.1.B-C, III.C, III.I-J
   * For Connections: Encoding Guide, skim: III.D-E, III.G, III.K
 
 We also do have video encoding guides. Please reach out to the PIs and Sergei for more information.
