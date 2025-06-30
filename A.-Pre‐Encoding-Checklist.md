@@ -3,7 +3,7 @@ Below is a list of editorial tasks that can help streamline the encoding process
 ***
 
 ## General Review
-Before encoding a piece, whether a Poem or a Connection, it is good practice to do a comprehensive review of the piece. Check for:
+Before encoding a piece, whether a Poem or a Connection, it is helpful to do a comprehensive review of the piece. Check for:
 
 ### Internal links to other _The Pulter Project_ Poems or Connections
 
