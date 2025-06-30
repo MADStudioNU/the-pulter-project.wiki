@@ -42,7 +42,7 @@ Check for any unusual formatting, such as indentation, spacing, notes, etc. and 
 
 ## For Brand New Encoders
 
-The most important thing before you begin encoding is to know where or who to consult when you need help. Always start with our GitHub Wiki, which contains most of the information you might need to be able to successfully encode a piece. If you still have questions, you can also reach out to our PIs (Wendy and Leah) and/or create a new "Issue" on GitHub and tag Sergei to push an email notification.
+The most important thing before you begin encoding is to know where or who to consult when you need help. Always start with our GitHub Wiki, which contains most of the information you might need to be able to successfully encode a piece. If you still have questions, you can also reach out to our PIs (Wendy and Leah) and/or create a new "Issue" on GitHub and tag Sergei (@sergei-kalugin) to push an email notification.
 
 There is a rather overwhelming load of information on the GitHub Wiki, so here are a few tips:
 * Start with the guide for the type of content you need to encode, and do not worry about the other materials until you need to. For example, if you need to start working on a Curation, read the Connections: Encoding Guide page carefully. Leave the Poems: Encoding Guide for now, because it can get confusing trying to understand and remember two different markup languages at the same time.
