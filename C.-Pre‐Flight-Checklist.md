@@ -40,7 +40,7 @@ Em dash | — | <img width="373" alt="Screenshot 2024-03-11 at 3 34 22 PM" src
 
 ## TPP Specific Conventions
 ### References within Poems
-See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Linking-to-TPP-Resources#from-a-poem).
+See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/B.-Linking-to-TPP-Resources#from-a-poem).
 
 ### References within Connections
-See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/Linking-to-TPP-Resources#from-a-connection).
+See [here](https://github.com/MADStudioNU/the-pulter-project/wiki/B.-Linking-to-TPP-Resources#from-a-connection).
