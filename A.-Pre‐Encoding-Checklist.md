@@ -9,7 +9,7 @@ Before encoding a piece, whether a Poem or a Connection, it is helpful to do a c
 
 Make sure that the links are properly formatted, in accordance with our project conventions. Internal links are different from regular hyperlinks, where a link can simply be attached to a word or phrase. Internal links require that the title of a Poem or Connection be properly and visibly referenced in full. Some Contributors might want to simply attach a hyperlink to a Pulter site to a word or phrase that is not the full title. This is not our standard, and should therefore be avoided. Be creative and flexible when working with a Contributor to suggest revision.
 
-See more [here](https://github.com/MADStudioNU/the-pulter-project/wiki/A.-Linking-to-TPP-Resources).
+See more [here](https://github.com/MADStudioNU/the-pulter-project/wiki/B.-Linking-to-TPP-Resources).
 
 
 ### External Hyperlinks
